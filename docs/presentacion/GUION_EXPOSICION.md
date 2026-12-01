@@ -1,6 +1,6 @@
 # Guion de exposición: BioMedManager
 
-Duración estimada: **8 a 10 minutos**, más 20 s del anuncio inicial, unos 50 segundos por diapositiva. Es una guía para decirlo con tus palabras, no para leerla.
+Duración estimada: **9 a 11 minutos**, más 20 s del anuncio inicial, unos 50 segundos por diapositiva. Es una guía para decirlo con tus palabras, no para leerla.
 
 ---
 
@@ -76,7 +76,17 @@ Duración estimada: **8 a 10 minutos**, más 20 s del anuncio inicial, unos 50 s
 
 *(Si vas a reproducirlos aquí, este es el momento: «App web pc.mp4» y luego «App mobil Celular instalacion.mp4».)*
 
-## 10. Project on GitHub (30 s)
+## 10. User Testing Results (50 s)
+
+> Además de las pruebas automáticas, quise saber si una persona real podía usar la app sola. Hice una **prueba virtual**: cada participante recibió el enlace, una lista de 8 tareas, como registrar un monitor, reportar una falla, resolverla y descargar el Excel, y luego respondió un formulario. Respondieron **3 estudiantes de Ingeniería Biomédica**, todos con prácticas en equipos médicos, y la probaron desde la computadora, desde el celular y desde ambos.
+>
+> Los tres resultados principales: **los 3 completaron todas las tareas sin ayuda**; los 3 calificaron la dificultad con un **2 sobre 4**, es decir, entre fácil e intermedio; y **los 3 dijeron que pagarían** por una app con estas funciones.
+>
+> Lo más difícil fue **ubicar dónde está cada opción** al principio, lo dijeron 2 de 3, y uno mencionó el paso de **«Mantenimiento» a «Operativo»**, que es justamente donde actúa la regla de salud. Lo más fácil fue agregar equipos y cambiar su estado.
+>
+> Soy honesto con el alcance: son 3 personas. Esto respalda que la app es usable, y es una primera señal para la hipótesis de ingresos del Canvas, pero **no valida el mercado**.
+
+## 11. Project on GitHub (30 s)
 
 > El código está en GitHub y la app está publicada. El proyecto es **reproducible en otra computadora**: el README explica la instalación paso a paso, hay un archivo de ejemplo para las variables de entorno y los scripts SQL recrean la base de datos con sus reglas y sus pruebas.
 >
@@ -89,4 +99,6 @@ Duración estimada: **8 a 10 minutos**, más 20 s del anuncio inicial, unos 50 s
 - **¿Por qué no hiciste un backend propio?** Supabase ya ofrece una API protegida por RLS. Un backend propio duplicaría lógica sin añadir seguridad. Las reglas importantes están en la base de datos, donde no se pueden saltar.
 - **¿Qué pasa si alguien manipula la app desde la consola del navegador?** La base de datos rechaza la operación, porque la regla está en triggers y permisos y no solo en la pantalla. Lo demostré con las pruebas automáticas.
 - **¿Por qué no usa IA?** No hacía falta: la regla de salud es determinista. Añadir IA implicaría costos y una clave secreta en un servidor, sin mejorar la seguridad del paciente.
-- **¿Cómo validaste el producto?** Con pruebas automáticas en la base de datos y con pruebas de usabilidad con usuarios. *(Completar con los resultados de tus 5 probadores.)*
+- **¿Cómo validaste el producto?** De dos formas: pruebas automáticas en la base de datos (12/12 y 6/6 correctas) y una prueba de usabilidad con 3 estudiantes de Ingeniería Biomédica, que completaron todas las tareas sin ayuda y calificaron la dificultad con 2 sobre 4.
+- **¿Por qué solo 3 usuarios?** Fueron las respuestas que llegaron al formulario. Es una muestra pequeña: sirve para encontrar problemas de uso, no para sacar conclusiones de mercado.
+- **¿Qué mejorarías según la prueba?** Que las opciones se encuentren más rápido al entrar por primera vez, y que el paso de «Mantenimiento» a «Operativo» explique mejor por qué está bloqueado cuando queda una falla pendiente.
