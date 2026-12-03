@@ -1,0 +1,117 @@
+{
+ "alta_vacia": {
+  "archivo": "demo_01_alta_vacia.png",
+  "foco": null
+ },
+ "alta_llena": {
+  "archivo": "demo_02_alta_llena.png",
+  "foco": null
+ },
+ "lista_operativo": {
+  "archivo": "demo_03_lista_operativo.png",
+  "foco": null
+ },
+ "ficha_operativo": {
+  "archivo": "demo_04_ficha_operativo.png",
+  "foco": null
+ },
+ "reporte": {
+  "archivo": "demo_05_reporte.png",
+  "foco": [
+   111,
+   1562,
+   949,
+   120
+  ]
+ },
+ "con_falla": {
+  "archivo": "demo_06_con_falla.png",
+  "foco": [
+   111,
+   639,
+   283,
+   84
+  ]
+ },
+ "intento": {
+  "archivo": "demo_07_intento.png",
+  "foco": [
+   111,
+   2178,
+   948,
+   126
+  ]
+ },
+ "bloqueo": {
+  "archivo": "demo_08_bloqueo.png",
+  "foco": [
+   183,
+   429,
+   804,
+   180
+  ]
+ },
+ "nota_cierre": {
+  "archivo": "demo_09_nota_cierre.png",
+  "foco": [
+   243,
+   2139,
+   517,
+   120
+  ]
+ },
+ "operativo_otra_vez": {
+  "archivo": "demo_10_operativo_otra_vez.png",
+  "foco": [
+   183,
+   429,
+   804,
+   60
+  ]
+ },
+ "trazabilidad": {
+  "archivo": "demo_11_trazabilidad.png",
+  "foco": [
+   111,
+   1350,
+   948,
+   72
+  ]
+ },
+ "etiqueta_qr": {
+  "archivo": "demo_12_etiqueta_qr.png",
+  "foco": [
+   249,
+   831,
+   672,
+   672
+  ]
+ },
+ "panel_arriba": {
+  "archivo": "demo_13_panel_arriba.png",
+  "foco": [
+   48,
+   507,
+   502,
+   126
+  ]
+ },
+ "panel_indicadores": {
+  "archivo": "demo_14_panel_indicadores.png",
+  "foco": [
+   111,
+   2190,
+   552,
+   60
+  ]
+ },
+ "panel_graficos": {
+  "archivo": "demo_15_panel_graficos.png",
+  "foco": [
+   48,
+   399,
+   997,
+   60
+  ]
+ }
+}

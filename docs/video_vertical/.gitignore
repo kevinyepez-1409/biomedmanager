@@ -1,0 +1,7 @@
+# Archivos intermedios que se regeneran con render.py / musica.py
+salida/*.wav
+salida/prueba_*.png
+salida/transcripcion.txt
+audio/*.wav
+__pycache__/
+estilo/__pycache__/

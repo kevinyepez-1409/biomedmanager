@@ -42,7 +42,7 @@ Entre corchetes, cómo se escribe para la voz cuando se pronuncia distinto. El s
 | 41–45 | Cuando el técnico lo repara, cierra la falla con una nota… | Formulario «Nota de cierre»: «Se cambió el cable de alimentación» |
 | 45–47 | y recién ahí vuelve al servicio. | Etiqueta cambia de rojo a verde |
 | 47–51 | Cada cambio queda en un historial que nadie puede editar. | Zoom a «Trazabilidad de estados» |
-| 51–54 | Cada equipo tiene su código QR [cu erre]. | Etiqueta QR de la app |
+| 51–54 | Cada equipo tiene su código QR [Q R]. | Etiqueta QR de la app |
 | 54–57 | Lo escaneas y llegas directo a su ficha. | Celular escaneando → ficha del equipo |
 | 57–61 | En el panel ves cuántos equipos están disponibles y cuánto tardan en repararse. | Indicadores y gráficos del panel |
 | 61–64 | Y con un clic, todo el inventario a Excel. | Botón «Exportar a Excel» → hoja descargada |

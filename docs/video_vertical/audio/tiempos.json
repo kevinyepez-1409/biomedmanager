@@ -1,0 +1,1293 @@
+[
+ {
+  "id": "gancho1",
+  "texto": "Este desfibrilador está dañado…",
+  "palabras": [
+   {
+    "texto": "Este",
+    "ini": 0.096291,
+    "fin": 0.374082
+   },
+   {
+    "texto": "desfibrilador",
+    "ini": 0.385666,
+    "fin": 1.056957
+   },
+   {
+    "texto": "está",
+    "ini": 1.0685,
+    "fin": 1.288416
+   },
+   {
+    "texto": "dañado…",
+    "ini": 1.3,
+    "fin": 1.786125
+   }
+  ]
+ },
+ {
+  "id": "gancho2",
+  "texto": "pero en el Excel dice: disponible.",
+  "palabras": [
+   {
+    "texto": "pero",
+    "ini": 0.096291,
+    "fin": 0.281457
+   },
+   {
+    "texto": "en",
+    "ini": 0.293041,
+    "fin": 0.374041
+   },
+   {
+    "texto": "el",
+    "ini": 0.385666,
+    "fin": 0.501416
+   },
+   {
+    "texto": "Excel",
+    "ini": 0.512958,
+    "fin": 0.837041
+   },
+   {
+    "texto": "dice:",
+    "ini": 0.848625,
+    "fin": 1.149541
+   },
+   {
+    "texto": "disponible.",
+    "ini": 1.41575,
+    "fin": 2.04075
+   }
+  ]
+ },
+ {
+  "id": "excel",
+  "texto": "En muchas clínicas pequeñas, el inventario de equipos médicos vive en una hoja de cálculo…",
+  "palabras": [
+   {
+    "texto": "En",
+    "ini": 0.096291,
+    "fin": 0.258332
+   },
+   {
+    "texto": "muchas",
+    "ini": 0.269916,
+    "fin": 0.617124
+   },
+   {
+    "texto": "clínicas",
+    "ini": 0.628708,
+    "fin": 1.091666
+   },
+   {
+    "texto": "pequeñas,",
+    "ini": 1.10325,
+    "fin": 1.635666
+   },
+   {
+    "texto": "el",
+    "ini": 1.890291,
+    "fin": 2.029166
+   },
+   {
+    "texto": "inventario",
+    "ini": 2.04075,
+    "fin": 2.561583
+   },
+   {
+    "texto": "de",
+    "ini": 2.573166,
+    "fin": 2.677332
+   },
+   {
+    "texto": "equipos",
+    "ini": 2.688875,
+    "fin": 3.105541
+   },
+   {
+    "texto": "médicos",
+    "ini": 3.117125,
+    "fin": 3.556958
+   },
+   {
+    "texto": "vive",
+    "ini": 3.5685,
+    "fin": 3.8
+   },
+   {
+    "texto": "en",
+    "ini": 3.811583,
+    "fin": 3.938916
+   },
+   {
+    "texto": "una",
+    "ini": 3.950458,
+    "fin": 4.147208
+   },
+   {
+    "texto": "hoja",
+    "ini": 4.158791,
+    "fin": 4.390291
+   },
+   {
+    "texto": "de",
+    "ini": 4.401833,
+    "fin": 4.517583
+   },
+   {
+    "texto": "cálculo…",
+    "ini": 4.529166,
+    "fin": 5.038416
+   }
+  ]
+ },
+ {
+  "id": "chat",
+  "texto": "o en un grupo de WhatsApp.",
+  "palabras": [
+   {
+    "texto": "o",
+    "ini": 0.096291,
+    "fin": 0.223624
+   },
+   {
+    "texto": "en",
+    "ini": 0.235166,
+    "fin": 0.327749
+   },
+   {
+    "texto": "un",
+    "ini": 0.339333,
+    "fin": 0.455083
+   },
+   {
+    "texto": "grupo",
+    "ini": 0.466666,
+    "fin": 0.744457
+   },
+   {
+    "texto": "de",
+    "ini": 0.756,
+    "fin": 0.837
+   },
+   {
+    "texto": "WhatsApp.",
+    "ini": 0.848625,
+    "fin": 1.357875
+   }
+  ]
+ },
+ {
+  "id": "riesgo",
+  "texto": "Y nada impide que un equipo con una falla llegue a un paciente.",
+  "palabras": [
+   {
+    "texto": "Y",
+    "ini": 0.096291,
+    "fin": 0.223624
+   },
+   {
+    "texto": "nada",
+    "ini": 0.235166,
+    "fin": 0.455082
+   },
+   {
+    "texto": "impide",
+    "ini": 0.466666,
+    "fin": 0.848624
+   },
+   {
+    "texto": "que",
+    "ini": 0.860166,
+    "fin": 0.975916
+   },
+   {
+    "texto": "un",
+    "ini": 0.9875,
+    "fin": 1.114833
+   },
+   {
+    "texto": "equipo",
+    "ini": 1.126375,
+    "fin": 1.485166
+   },
+   {
+    "texto": "con",
+    "ini": 1.49675,
+    "fin": 1.670375
+   },
+   {
+    "texto": "una",
+    "ini": 1.681958,
+    "fin": 1.843999
+   },
+   {
+    "texto": "falla",
+    "ini": 1.855541,
+    "fin": 2.133332
+   },
+   {
+    "texto": "llegue",
+    "ini": 2.144916,
+    "fin": 2.445832
+   },
+   {
+    "texto": "a",
+    "ini": 2.457416,
+    "fin": 2.5037069
+   },
+   {
+    "texto": "un",
+    "ini": 2.515291,
+    "fin": 2.631041
+   },
+   {
+    "texto": "paciente.",
+    "ini": 2.642583,
+    "fin": 3.174999
+   }
+  ]
+ },
+ {
+  "id": "logo",
+  "texto": "Por eso creé BioMedManager.",
+  "palabras": [
+   {
+    "texto": "Por",
+    "ini": 0.096291,
+    "fin": 0.246749
+   },
+   {
+    "texto": "eso",
+    "ini": 0.258333,
+    "fin": 0.466666
+   },
+   {
+    "texto": "creé",
+    "ini": 0.47825,
+    "fin": 0.732875
+   },
+   {
+    "texto": "BioMedManager.",
+    "ini": 0.744458,
+    "fin": 1.705082
+   }
+  ]
+ },
+ {
+  "id": "panel",
+  "texto": "Una app web gratuita para controlar cada equipo y cada falla, de principio a fin.",
+  "palabras": [
+   {
+    "texto": "Una",
+    "ini": 0.096291,
+    "fin": 0.362499
+   },
+   {
+    "texto": "app",
+    "ini": 0.374083,
+    "fin": 0.559249
+   },
+   {
+    "texto": "web",
+    "ini": 0.570833,
+    "fin": 0.802333
+   },
+   {
+    "texto": "gratuita",
+    "ini": 0.813875,
+    "fin": 1.276833
+   },
+   {
+    "texto": "para",
+    "ini": 1.288416,
+    "fin": 1.462041
+   },
+   {
+    "texto": "controlar",
+    "ini": 1.473625,
+    "fin": 1.95975
+   },
+   {
+    "texto": "cada",
+    "ini": 1.971291,
+    "fin": 2.214332
+   },
+   {
+    "texto": "equipo",
+    "ini": 2.225916,
+    "fin": 2.596291
+   },
+   {
+    "texto": "y",
+    "ini": 2.607875,
+    "fin": 2.677333
+   },
+   {
+    "texto": "cada",
+    "ini": 2.688875,
+    "fin": 2.9435
+   },
+   {
+    "texto": "falla,",
+    "ini": 2.955083,
+    "fin": 3.267583
+   },
+   {
+    "texto": "de",
+    "ini": 3.510666,
+    "fin": 3.603249
+   },
+   {
+    "texto": "principio",
+    "ini": 3.614833,
+    "fin": 4.112499
+   },
+   {
+    "texto": "a",
+    "ini": 4.124083,
+    "fin": 4.158791
+   },
+   {
+    "texto": "fin.",
+    "ini": 4.170375,
+    "fin": 4.459708
+   }
+  ]
+ },
+ {
+  "id": "alta",
+  "texto": "Mira: registro el desfibrilador…",
+  "palabras": [
+   {
+    "texto": "Mira:",
+    "ini": 0.096291,
+    "fin": 0.466666
+   },
+   {
+    "texto": "registro",
+    "ini": 0.732875,
+    "fin": 1.207416
+   },
+   {
+    "texto": "el",
+    "ini": 1.219,
+    "fin": 1.2652909
+   },
+   {
+    "texto": "desfibrilador…",
+    "ini": 1.276833,
+    "fin": 2.063874
+   }
+  ]
+ },
+ {
+  "id": "operativo",
+  "texto": "y aparece como operativo.",
+  "palabras": [
+   {
+    "texto": "y",
+    "ini": 0.096291,
+    "fin": 0.235166
+   },
+   {
+    "texto": "aparece",
+    "ini": 0.24675,
+    "fin": 0.663416
+   },
+   {
+    "texto": "como",
+    "ini": 0.675,
+    "fin": 0.883333
+   },
+   {
+    "texto": "operativo.",
+    "ini": 0.894916,
+    "fin": 1.531499
+   }
+  ]
+ },
+ {
+  "id": "reporte",
+  "texto": "Alguien nota que la pantalla no enciende y reporta la falla.",
+  "palabras": [
+   {
+    "texto": "Alguien",
+    "ini": 0.096291,
+    "fin": 0.431957
+   },
+   {
+    "texto": "nota",
+    "ini": 0.4435,
+    "fin": 0.698125
+   },
+   {
+    "texto": "que",
+    "ini": 0.709708,
+    "fin": 0.825458
+   },
+   {
+    "texto": "la",
+    "ini": 0.837041,
+    "fin": 0.918041
+   },
+   {
+    "texto": "pantalla",
+    "ini": 0.929625,
+    "fin": 1.369458
+   },
+   {
+    "texto": "no",
+    "ini": 1.381,
+    "fin": 1.473583
+   },
+   {
+    "texto": "enciende",
+    "ini": 1.485166,
+    "fin": 1.901832
+   },
+   {
+    "texto": "y",
+    "ini": 1.913416,
+    "fin": 1.994416
+   },
+   {
+    "texto": "reporta",
+    "ini": 2.006,
+    "fin": 2.422666
+   },
+   {
+    "texto": "la",
+    "ini": 2.43425,
+    "fin": 2.526833
+   },
+   {
+    "texto": "falla.",
+    "ini": 2.538416,
+    "fin": 2.920374
+   }
+  ]
+ },
+ {
+  "id": "confalla",
+  "texto": "El equipo pasa solo a «Con falla».",
+  "palabras": [
+   {
+    "texto": "El",
+    "ini": 0.096291,
+    "fin": 0.258332
+   },
+   {
+    "texto": "equipo",
+    "ini": 0.269916,
+    "fin": 0.617124
+   },
+   {
+    "texto": "pasa",
+    "ini": 0.628708,
+    "fin": 0.918041
+   },
+   {
+    "texto": "solo",
+    "ini": 0.929625,
+    "fin": 1.207416
+   },
+   {
+    "texto": "a",
+    "ini": 1.219,
+    "fin": 1.253708
+   },
+   {
+    "texto": "Con",
+    "ini": 1.265291,
+    "fin": 1.427332
+   },
+   {
+    "texto": "falla.",
+    "ini": 1.438875,
+    "fin": 1.80925
+   }
+  ]
+ },
+ {
+  "id": "intento",
+  "texto": "Ahora intento marcarlo operativo otra vez…",
+  "palabras": [
+   {
+    "texto": "Ahora",
+    "ini": 0.096291,
+    "fin": 0.374082
+   },
+   {
+    "texto": "intento",
+    "ini": 0.385666,
+    "fin": 0.802332
+   },
+   {
+    "texto": "marcarlo",
+    "ini": 0.813875,
+    "fin": 1.26525
+   },
+   {
+    "texto": "operativo",
+    "ini": 1.276833,
+    "fin": 1.867124
+   },
+   {
+    "texto": "otra",
+    "ini": 1.878708,
+    "fin": 2.110208
+   },
+   {
+    "texto": "vez…",
+    "ini": 2.12175,
+    "fin": 2.492125
+   }
+  ]
+ },
+ {
+  "id": "bloqueo",
+  "texto": "y la app no me deja.",
+  "palabras": [
+   {
+    "texto": "y",
+    "ini": 0.096291,
+    "fin": 0.212041
+   },
+   {
+    "texto": "la",
+    "ini": 0.223625,
+    "fin": 0.39725
+   },
+   {
+    "texto": "app",
+    "ini": 0.408791,
+    "fin": 0.570832
+   },
+   {
+    "texto": "no",
+    "ini": 0.582416,
+    "fin": 0.732874
+   },
+   {
+    "texto": "me",
+    "ini": 0.744458,
+    "fin": 0.837041
+   },
+   {
+    "texto": "deja.",
+    "ini": 0.848625,
+    "fin": 1.219
+   }
+  ]
+ },
+ {
+  "id": "regla",
+  "texto": "Esa es la regla: ningún equipo con una falla abierta puede figurar como disponible.",
+  "palabras": [
+   {
+    "texto": "Esa",
+    "ini": 0.096291,
+    "fin": 0.374082
+   },
+   {
+    "texto": "es",
+    "ini": 0.385666,
+    "fin": 0.512999
+   },
+   {
+    "texto": "la",
+    "ini": 0.524541,
+    "fin": 0.605541
+   },
+   {
+    "texto": "regla:",
+    "ini": 0.617125,
+    "fin": 0.952791
+   },
+   {
+    "texto": "ningún",
+    "ini": 1.253708,
+    "fin": 1.554624
+   },
+   {
+    "texto": "equipo",
+    "ini": 1.566208,
+    "fin": 1.913416
+   },
+   {
+    "texto": "con",
+    "ini": 1.925,
+    "fin": 2.075458
+   },
+   {
+    "texto": "una",
+    "ini": 2.087041,
+    "fin": 2.249082
+   },
+   {
+    "texto": "falla",
+    "ini": 2.260666,
+    "fin": 2.526874
+   },
+   {
+    "texto": "abierta",
+    "ini": 2.538416,
+    "fin": 2.920374
+   },
+   {
+    "texto": "puede",
+    "ini": 2.931958,
+    "fin": 3.174999
+   },
+   {
+    "texto": "figurar",
+    "ini": 3.186583,
+    "fin": 3.591666
+   },
+   {
+    "texto": "como",
+    "ini": 3.60325,
+    "fin": 3.823166
+   },
+   {
+    "texto": "disponible.",
+    "ini": 3.834708,
+    "fin": 4.459708
+   }
+  ]
+ },
+ {
+  "id": "bd",
+  "texto": "Y está en la base de datos, no solo en el botón.",
+  "palabras": [
+   {
+    "texto": "Y",
+    "ini": 0.096291,
+    "fin": 0.269916
+   },
+   {
+    "texto": "está",
+    "ini": 0.2815,
+    "fin": 0.536125
+   },
+   {
+    "texto": "en",
+    "ini": 0.547666,
+    "fin": 0.617124
+   },
+   {
+    "texto": "la",
+    "ini": 0.628708,
+    "fin": 0.698166
+   },
+   {
+    "texto": "base",
+    "ini": 0.709708,
+    "fin": 0.975916
+   },
+   {
+    "texto": "de",
+    "ini": 0.9875,
+    "fin": 1.0685
+   },
+   {
+    "texto": "datos,",
+    "ini": 1.080083,
+    "fin": 1.496749
+   },
+   {
+    "texto": "no",
+    "ini": 1.716666,
+    "fin": 1.913416
+   },
+   {
+    "texto": "solo",
+    "ini": 1.925,
+    "fin": 2.214333
+   },
+   {
+    "texto": "en",
+    "ini": 2.225916,
+    "fin": 2.295374
+   },
+   {
+    "texto": "el",
+    "ini": 2.306958,
+    "fin": 2.399541
+   },
+   {
+    "texto": "botón.",
+    "ini": 2.411125,
+    "fin": 2.827791
+   }
+  ]
+ },
+ {
+  "id": "cierre",
+  "texto": "Cuando el técnico lo repara, cierra la falla con una nota…",
+  "palabras": [
+   {
+    "texto": "Cuando",
+    "ini": 0.096291,
+    "fin": 0.339332
+   },
+   {
+    "texto": "el",
+    "ini": 0.350916,
+    "fin": 0.455082
+   },
+   {
+    "texto": "técnico",
+    "ini": 0.466666,
+    "fin": 0.860166
+   },
+   {
+    "texto": "lo",
+    "ini": 0.87175,
+    "fin": 0.964333
+   },
+   {
+    "texto": "repara,",
+    "ini": 0.975916,
+    "fin": 1.369416
+   },
+   {
+    "texto": "cierra",
+    "ini": 1.635666,
+    "fin": 1.936582
+   },
+   {
+    "texto": "la",
+    "ini": 1.948166,
+    "fin": 2.063916
+   },
+   {
+    "texto": "falla",
+    "ini": 2.075458,
+    "fin": 2.353249
+   },
+   {
+    "texto": "con",
+    "ini": 2.364833,
+    "fin": 2.549999
+   },
+   {
+    "texto": "una",
+    "ini": 2.561583,
+    "fin": 2.723624
+   },
+   {
+    "texto": "nota…",
+    "ini": 2.735166,
+    "fin": 3.117124
+   }
+  ]
+ },
+ {
+  "id": "vuelve",
+  "texto": "y recién ahí vuelve al servicio.",
+  "palabras": [
+   {
+    "texto": "y",
+    "ini": 0.096291,
+    "fin": 0.235166
+   },
+   {
+    "texto": "recién",
+    "ini": 0.24675,
+    "fin": 0.628708
+   },
+   {
+    "texto": "ahí",
+    "ini": 0.640291,
+    "fin": 0.825457
+   },
+   {
+    "texto": "vuelve",
+    "ini": 0.837041,
+    "fin": 1.126374
+   },
+   {
+    "texto": "al",
+    "ini": 1.137958,
+    "fin": 1.218958
+   },
+   {
+    "texto": "servicio.",
+    "ini": 1.230541,
+    "fin": 1.797666
+   }
+  ]
+ },
+ {
+  "id": "historial",
+  "texto": "Cada cambio queda en un historial que nadie puede editar.",
+  "palabras": [
+   {
+    "texto": "Cada",
+    "ini": 0.096291,
+    "fin": 0.327791
+   },
+   {
+    "texto": "cambio",
+    "ini": 0.339333,
+    "fin": 0.663416
+   },
+   {
+    "texto": "queda",
+    "ini": 0.675,
+    "fin": 0.918041
+   },
+   {
+    "texto": "en",
+    "ini": 0.929625,
+    "fin": 0.999083
+   },
+   {
+    "texto": "un",
+    "ini": 1.010666,
+    "fin": 1.103249
+   },
+   {
+    "texto": "historial",
+    "ini": 1.114833,
+    "fin": 1.600958
+   },
+   {
+    "texto": "que",
+    "ini": 1.6125,
+    "fin": 1.72825
+   },
+   {
+    "texto": "nadie",
+    "ini": 1.739833,
+    "fin": 2.087041
+   },
+   {
+    "texto": "puede",
+    "ini": 2.098625,
+    "fin": 2.35325
+   },
+   {
+    "texto": "editar.",
+    "ini": 2.364833,
+    "fin": 2.850958
+   }
+  ]
+ },
+ {
+  "id": "qr",
+  "texto": "Cada equipo tiene su código QR.",
+  "palabras": [
+   {
+    "texto": "Cada",
+    "ini": 0.096291,
+    "fin": 0.316207
+   },
+   {
+    "texto": "equipo",
+    "ini": 0.327791,
+    "fin": 0.663457
+   },
+   {
+    "texto": "tiene",
+    "ini": 0.675,
+    "fin": 0.929625
+   },
+   {
+    "texto": "su",
+    "ini": 0.941208,
+    "fin": 1.080083
+   },
+   {
+    "texto": "código",
+    "ini": 1.091666,
+    "fin": 1.508332
+   },
+   {
+    "texto": "QR.",
+    "ini": 1.519916,
+    "fin": 2.017583
+   }
+  ]
+ },
+ {
+  "id": "escaneo",
+  "texto": "Lo escaneas y llegas directo a su ficha.",
+  "palabras": [
+   {
+    "texto": "Lo",
+    "ini": 0.096291,
+    "fin": 0.223624
+   },
+   {
+    "texto": "escaneas",
+    "ini": 0.235166,
+    "fin": 0.848582
+   },
+   {
+    "texto": "y",
+    "ini": 1.0685,
+    "fin": 1.1495
+   },
+   {
+    "texto": "llegas",
+    "ini": 1.161125,
+    "fin": 1.496791
+   },
+   {
+    "texto": "directo",
+    "ini": 1.508333,
+    "fin": 1.843999
+   },
+   {
+    "texto": "a",
+    "ini": 1.855541,
+    "fin": 1.878707
+   },
+   {
+    "texto": "su",
+    "ini": 1.890291,
+    "fin": 2.029166
+   },
+   {
+    "texto": "ficha.",
+    "ini": 2.04075,
+    "fin": 2.43425
+   }
+  ]
+ },
+ {
+  "id": "indicadores",
+  "texto": "En el panel ves cuántos equipos están disponibles y cuánto tardan en repararse.",
+  "palabras": [
+   {
+    "texto": "En",
+    "ini": 0.096291,
+    "fin": 0.258332
+   },
+   {
+    "texto": "el",
+    "ini": 0.269916,
+    "fin": 0.385666
+   },
+   {
+    "texto": "panel",
+    "ini": 0.397208,
+    "fin": 0.674999
+   },
+   {
+    "texto": "ves",
+    "ini": 0.686583,
+    "fin": 0.883333
+   },
+   {
+    "texto": "cuántos",
+    "ini": 0.894916,
+    "fin": 1.265291
+   },
+   {
+    "texto": "equipos",
+    "ini": 1.276833,
+    "fin": 1.670333
+   },
+   {
+    "texto": "están",
+    "ini": 1.681958,
+    "fin": 1.936583
+   },
+   {
+    "texto": "disponibles",
+    "ini": 1.948166,
+    "fin": 2.607874
+   },
+   {
+    "texto": "y",
+    "ini": 2.619458,
+    "fin": 2.688916
+   },
+   {
+    "texto": "cuánto",
+    "ini": 2.700458,
+    "fin": 3.024541
+   },
+   {
+    "texto": "tardan",
+    "ini": 3.036125,
+    "fin": 3.418083
+   },
+   {
+    "texto": "en",
+    "ini": 3.429625,
+    "fin": 3.522208
+   },
+   {
+    "texto": "repararse.",
+    "ini": 3.533791,
+    "fin": 4.112499
+   }
+  ]
+ },
+ {
+  "id": "excelexport",
+  "texto": "Y con un clic, todo el inventario a Excel.",
+  "palabras": [
+   {
+    "texto": "Y",
+    "ini": 0.096291,
+    "fin": 0.212041
+   },
+   {
+    "texto": "con",
+    "ini": 0.223625,
+    "fin": 0.39725
+   },
+   {
+    "texto": "un",
+    "ini": 0.408791,
+    "fin": 0.524541
+   },
+   {
+    "texto": "clic,",
+    "ini": 0.536125,
+    "fin": 0.860208
+   },
+   {
+    "texto": "todo",
+    "ini": 1.126375,
+    "fin": 1.311541
+   },
+   {
+    "texto": "el",
+    "ini": 1.323166,
+    "fin": 1.392624
+   },
+   {
+    "texto": "inventario",
+    "ini": 1.404166,
+    "fin": 1.994457
+   },
+   {
+    "texto": "a",
+    "ini": 2.006,
+    "fin": 2.110166
+   },
+   {
+    "texto": "Excel.",
+    "ini": 2.12175,
+    "fin": 2.538416
+   }
+  ]
+ },
+ {
+  "id": "instalar",
+  "texto": "Además, se instala en el celular como cualquier app.",
+  "palabras": [
+   {
+    "texto": "Además,",
+    "ini": 0.096291,
+    "fin": 0.593957
+   },
+   {
+    "texto": "se",
+    "ini": 0.825458,
+    "fin": 0.999083
+   },
+   {
+    "texto": "instala",
+    "ini": 1.010666,
+    "fin": 1.438916
+   },
+   {
+    "texto": "en",
+    "ini": 1.450458,
+    "fin": 1.531458
+   },
+   {
+    "texto": "el",
+    "ini": 1.543041,
+    "fin": 1.647207
+   },
+   {
+    "texto": "celular",
+    "ini": 1.658791,
+    "fin": 2.075457
+   },
+   {
+    "texto": "como",
+    "ini": 2.087041,
+    "fin": 2.330082
+   },
+   {
+    "texto": "cualquier",
+    "ini": 2.341666,
+    "fin": 2.735166
+   },
+   {
+    "texto": "app.",
+    "ini": 2.74675,
+    "fin": 3.082416
+   }
+  ]
+ },
+ {
+  "id": "autor",
+  "texto": "La hice para mi proyecto de Programación Avanzada en Yachay Tech.",
+  "palabras": [
+   {
+    "texto": "La",
+    "ini": 0.096291,
+    "fin": 0.269916
+   },
+   {
+    "texto": "hice",
+    "ini": 0.2815,
+    "fin": 0.536125
+   },
+   {
+    "texto": "para",
+    "ini": 0.547666,
+    "fin": 0.721291
+   },
+   {
+    "texto": "mi",
+    "ini": 0.732875,
+    "fin": 0.837041
+   },
+   {
+    "texto": "proyecto",
+    "ini": 0.848625,
+    "fin": 1.288458
+   },
+   {
+    "texto": "de",
+    "ini": 1.3,
+    "fin": 1.404166
+   },
+   {
+    "texto": "Programación",
+    "ini": 1.41575,
+    "fin": 2.006041
+   },
+   {
+    "texto": "Avanzada",
+    "ini": 2.017583,
+    "fin": 2.526833
+   },
+   {
+    "texto": "en",
+    "ini": 2.538416,
+    "fin": 2.654166
+   },
+   {
+    "texto": "Yachay",
+    "ini": 2.66575,
+    "fin": 3.036125
+   },
+   {
+    "texto": "Tech.",
+    "ini": 3.047666,
+    "fin": 3.360166
+   }
+  ]
+ },
+ {
+  "id": "pregunta",
+  "texto": "¿Qué función le agregarías tú? Déjamelo en los comentarios…",
+  "palabras": [
+   {
+    "texto": "¿Qué",
+    "ini": 0.096291,
+    "fin": 0.200457
+   },
+   {
+    "texto": "función",
+    "ini": 0.212041,
+    "fin": 0.617124
+   },
+   {
+    "texto": "le",
+    "ini": 0.628708,
+    "fin": 0.686583
+   },
+   {
+    "texto": "agregarías",
+    "ini": 0.698166,
+    "fin": 1.288457
+   },
+   {
+    "texto": "tú?",
+    "ini": 1.3,
+    "fin": 1.49675
+   },
+   {
+    "texto": "Déjamelo",
+    "ini": 2.291666,
+    "fin": 2.870374
+   },
+   {
+    "texto": "en",
+    "ini": 2.881958,
+    "fin": 2.9282489
+   },
+   {
+    "texto": "los",
+    "ini": 2.939833,
+    "fin": 3.055583
+   },
+   {
+    "texto": "comentarios…",
+    "ini": 3.067125,
+    "fin": 3.831
+   }
+  ]
+ },
+ {
+  "id": "compartir",
+  "texto": "y compártelo con alguien que trabaje en salud.",
+  "palabras": [
+   {
+    "texto": "y",
+    "ini": 0.096291,
+    "fin": 0.212041
+   },
+   {
+    "texto": "compártelo",
+    "ini": 0.223625,
+    "fin": 0.848625
+   },
+   {
+    "texto": "con",
+    "ini": 0.860166,
+    "fin": 1.033791
+   },
+   {
+    "texto": "alguien",
+    "ini": 1.045375,
+    "fin": 1.334708
+   },
+   {
+    "texto": "que",
+    "ini": 1.346291,
+    "fin": 1.473624
+   },
+   {
+    "texto": "trabaje",
+    "ini": 1.485166,
+    "fin": 1.867124
+   },
+   {
+    "texto": "en",
+    "ini": 1.878708,
+    "fin": 1.959708
+   },
+   {
+    "texto": "salud.",
+    "ini": 1.971291,
+    "fin": 2.387957
+   }
+  ]
+ }
+]
