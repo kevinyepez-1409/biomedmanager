@@ -1,0 +1,8 @@
+1
+00:00:00,100 --> 00:00:04,760
+Este desfibrilador está dañado... pero en el Excel dice: disponible.
+
+2
+00:00:04,710 --> 00:00:09,895
+Por eso creé Bio Med Mánayer, una app que no te deja mentir sobre un equipo médico.
+
